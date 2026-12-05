@@ -93,7 +93,7 @@ strong { font-weight: 600; color: var(--ink); }
 .history li { display: grid; grid-template-columns: 7.2rem 1fr; align-items: baseline; gap: .7rem; margin-bottom: 1rem; }
 .history li:last-child { margin-bottom: 0; }
 .history li > span, .highlights p > span { font-size: .9rem; color: var(--muted); }
-.highlights h3:not(:first-child) { margin-top: 1.7rem; }
+.awards { border-top: 1px solid var(--line); padding-top: 1.5rem; }
 footer { padding-block: 1.5rem; font-size: .9rem; }
 @media (max-width: 46rem) {
   .wrap { width: min(100% - 2.5rem, 62rem); }
@@ -116,4 +116,8 @@ footer { padding-block: 1.5rem; font-size: .9rem; }
   .citation { flex-direction: row; align-items: baseline; gap: .65rem; }
   .citation time { font-size: 1.15rem; }
   .history li { grid-template-columns: 1fr; gap: .15rem; }
+}
+@media (max-width: 23rem) {
+  .nav-row { flex-wrap: wrap; gap: .25rem 1rem; padding-block: .5rem; }
+  nav { flex-wrap: wrap; gap: .35rem .85rem; }
 }
