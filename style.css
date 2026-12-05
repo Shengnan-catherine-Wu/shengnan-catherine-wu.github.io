@@ -69,6 +69,7 @@ h1 span { font: 400 .33em/1.5 system-ui, sans-serif; letter-spacing: .08em; whit
 .portrait { grid-area: photo; align-self: center; display: block; width: clamp(9.5rem, 17vw, 12.625rem); height: auto; border: .35rem solid white; box-shadow: 0 0 0 1px #c9d6cb, 5px 6px 0 #dce5db; }
 .bio { grid-area: bio; max-width: 44rem; }
 .bio p { margin-top: 1.2rem; font-size: 1.075rem; }
+.bio p + p { margin-top: .85rem; }
 .contact { flex-wrap: wrap; gap: .6rem 1.4rem; margin-top: 1.45rem; }
 .contact a, .resources a { font-weight: 600; font-size: .94rem; }
 .section { padding-block: clamp(2.4rem, 4.5vw, 4rem); }
