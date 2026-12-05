@@ -82,18 +82,16 @@ h2 { font-size: clamp(2.2rem, 4vw, 3rem); letter-spacing: -.05em; line-height: 1
 .citation span { margin-top: .24rem; font-size: .8rem; }
 .papers h3 { max-width: 49rem; font-size: clamp(1.3rem, 2.3vw, 1.6rem); line-height: 1.22; letter-spacing: -.025em; }
 .papers h3 a { color: var(--ink); }
-.authors, .venue, .highlights p span, footer { color: var(--muted); }
+.authors, .venue, footer { color: var(--muted); }
 .authors { margin-top: .45rem; }
 strong { font-weight: 600; color: var(--ink); }
 .venue { margin-top: .27rem; font-size: .93rem; }
 .resources { margin-top: .5rem; }
 .background { background: #f6f8f5; border-block: 1px solid var(--line); }
-.columns { border-top: 1px solid var(--line); padding-top: 1.5rem; display: grid; grid-template-columns: 1.4fr 1fr; gap: 3.25rem; }
-.columns h3 { font-size: 1.5rem; line-height: 1.25; letter-spacing: -.025em; margin-bottom: 1rem; }
 .history li { display: grid; grid-template-columns: 7.2rem 1fr; align-items: baseline; gap: .7rem; margin-bottom: 1rem; }
 .history li:last-child { margin-bottom: 0; }
-.history li > span, .highlights p > span { font-size: .9rem; color: var(--muted); }
-.awards { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.history li > span { font-size: .9rem; color: var(--muted); }
+.history { border-top: 1px solid var(--line); padding-top: 1.5rem; }
 footer { padding-block: 1.5rem; font-size: .9rem; }
 @media (max-width: 46rem) {
   .wrap { width: min(100% - 2.5rem, 62rem); }
@@ -102,7 +100,6 @@ footer { padding-block: 1.5rem; font-size: .9rem; }
   h1 { font-size: clamp(2.4rem, 7vw, 3rem); }
   h1 span { display: block; margin-top: .25rem; font-size: 1.05rem; }
   .bio p { margin-top: 0; }
-  .columns { grid-template-columns: 1fr; gap: 2.2rem; }
 }
 @media (max-width: 32rem) {
   .nav-row { min-height: 3.7rem; }
@@ -117,7 +114,7 @@ footer { padding-block: 1.5rem; font-size: .9rem; }
   .citation time { font-size: 1.15rem; }
   .history li { grid-template-columns: 1fr; gap: .15rem; }
 }
-@media (max-width: 23rem) {
+@media (max-width: 27rem) {
   .nav-row { flex-wrap: wrap; gap: .25rem 1rem; padding-block: .5rem; }
   nav { flex-wrap: wrap; gap: .35rem .85rem; }
 }
